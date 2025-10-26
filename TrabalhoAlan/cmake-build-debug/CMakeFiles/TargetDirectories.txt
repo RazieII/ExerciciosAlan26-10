@@ -1,0 +1,3 @@
+C:/Users/migue/CLionProjects/TrabalhoAlan/cmake-build-debug/CMakeFiles/TrabalhoAlan.dir
+C:/Users/migue/CLionProjects/TrabalhoAlan/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/migue/CLionProjects/TrabalhoAlan/cmake-build-debug/CMakeFiles/rebuild_cache.dir
